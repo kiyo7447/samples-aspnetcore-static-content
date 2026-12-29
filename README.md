@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリは [samples-dotnet](https://github.com/kiyo7447/samples-dotnet/tree/main/static-content) に統合しました。今後の更新は統合先で行います。
+
 # ASP.NET Core 静的コンテンツ配信の高速化サンプル
 
 ASP.NET Coreで静的コンテンツを配信するときの、パフォーマンス向上を試したサンプルです。
